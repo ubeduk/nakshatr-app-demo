@@ -173,7 +173,7 @@ class OnboardingScreen extends GetView<OnboardingController> {
             child: Container(
               decoration: BoxDecoration(
                 color: const Color(0xFFDCEBFF)
-                    .withOpacity(0.65),
+                    .withValues(alpha: 0.65),
 
                 borderRadius:
                 BorderRadius.circular(
@@ -425,7 +425,7 @@ class OnboardingScreen extends GetView<OnboardingController> {
                 boxShadow: [
                   BoxShadow(
                     color: Colors.black
-                        .withOpacity(0.05),
+                        .withValues(alpha: 0.05),
 
                     blurRadius: 10,
 

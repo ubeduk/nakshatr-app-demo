@@ -52,7 +52,7 @@ class SplashView extends GetView<SplashController> {
                 shape: BoxShape.circle,
                 boxShadow: [
                   BoxShadow(
-                    color: AppColors.primary.withOpacity(0.20),
+                    color: AppColors.primary.withValues(alpha: 0.20),
                     blurRadius: 150,
                     spreadRadius: 30,
                   ),
@@ -180,7 +180,7 @@ class SplashView extends GetView<SplashController> {
                       child: Container(
                         height: 5,
                         color:
-                        Colors.white.withOpacity(0.15),
+                        Colors.white.withValues(alpha: 0.15),
 
                         child: FractionallySizedBox(
                           alignment:
@@ -231,12 +231,12 @@ class ConstellationPainter extends CustomPainter {
       ) {
     final linePaint = Paint()
       ..color = const Color(0xFF0E93FB)
-          .withOpacity(0.14)
+          .withValues(alpha: 0.14)
       ..strokeWidth = 0.8;
 
     final dotPaint = Paint()
       ..color = const Color(0xFF0E93FB)
-          .withOpacity(0.6);
+          .withValues(alpha: 0.6);
 
     final points = [
       Offset(size.width * 0.10, size.height * 0.16),
@@ -369,7 +369,7 @@ class RadarPainter extends CustomPainter {
 
       paint.color =
           const Color(0xFF0E93FB)
-              .withOpacity(0.20);
+              .withValues(alpha: 0.20);
 
       canvas.drawOval(
         Rect.fromCenter(
@@ -387,8 +387,8 @@ class RadarPainter extends CustomPainter {
 
     paint.color =
         const Color(0xFF22A7FF)
-            .withOpacity(
-          1 - progress,
+            .withValues(
+          alpha: 1 - progress,
         );
 
     canvas.drawOval(
@@ -405,7 +405,7 @@ class RadarPainter extends CustomPainter {
       ..shader = RadialGradient(
         colors: [
           const Color(0xFF22A7FF)
-              .withOpacity(.9),
+              .withValues(alpha: .9),
           Colors.transparent,
         ],
       ).createShader(
